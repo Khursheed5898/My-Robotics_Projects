@@ -1,0 +1,15 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.tmp
+
+# Local personal documents (resumes / drafts)
+*.pdf
+*.docx
+
+# Large video files exceeding GitHub 100 MB limit
+*.mp4
