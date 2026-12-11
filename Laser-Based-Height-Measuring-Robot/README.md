@@ -16,9 +16,16 @@
 - **Sensor Calibration:** Implements Embedded C algorithms in Arduino IDE for laser sensor calibration and reliable height estimation.
 - **Custom Mechatronics:** Built with 3D prototyping and a tripod-mounted mechatronic assembly for stable vertical sensing.
 
+## Applications
+
+- **Surveying:** Measuring the height of landforms, buildings, or infrastructure for mapping and surveying purposes.
+- **Military Operations:** Supporting military units with accurate height and terrain data for tactical planning and operations.
+- **Forestry:** Estimating tree height for forest inventory, management, and conservation.
+- **Environmental Monitoring:** Tracking changes in glacier height and wave height.
+
 ## Team & Mentorship
 
-- **Team Members:** Khursheed Alam, Utkarsh Tripathi, Aditya Kumar
+- **Team Members:** Khursheed Alam, Utkarsh Tripathi, Aditya Kumar Raj, Abhiyanshu Kumar, Priyanshu Shukla
 - **Mentor:** Divya Srivastava
 - **Organizers & Faculty Acknowledgements:** Prof. (Dr.) Praveen Kumar Shukla (Dean, SOE, BBD University), Prof. (Dr.) S. C. Sharma (Pro Vice Chancellor, BBD University), and Harsh Dev
 
@@ -67,10 +74,15 @@ Showcasing the LBVHMR prototype at TechXplore with faculty member Dr. Harsh Dev 
 - **Hardware & Actuation:** Stepper Motors, DC Motors, Mechatronics
 - **CAD & Prototyping:** 3D Prototyping
 
+## Firmware / Source Code
+
+- [code/lbvhmr_height_measurement.ino](./code/lbvhmr_height_measurement.ino) — Arduino sketch combining the **HC-SR04** ultrasonic sensor (base distance `base`) and **MPU6050** IMU (elevation angle `AngleY` via I2C `0x68`) to compute vertical height using `height = base * tan(angleRadians)`.
+
 ## Suggested Repository Structure
 
 ```text
 Laser-Based-Height-Measuring-Robot/
+├── code/              # Arduino sketch (HC-SR04 + MPU6050 height calculation)
 ├── firmware/          # Embedded C / Arduino IDE source code & calibration routines
 ├── hardware/          # Wiring diagrams, schematics, and BOM
 ├── cad/               # 3D printable parts and mechanical assembly files
