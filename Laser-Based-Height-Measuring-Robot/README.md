@@ -22,11 +22,27 @@
 - **Mentor:** Divya Srivastava
 - **Organizers & Faculty Acknowledgements:** Prof. (Dr.) Praveen Kumar Shukla (Dean, SOE, BBD University), Prof. (Dr.) S. C. Sharma (Pro Vice Chancellor, BBD University), and Harsh Dev
 
-## Project Showcase & Certificate
+## Project Showcase & Certificates
 
-### TechXplore Exhibition Prototype (Project #23 — LBVHMR)
+### LBVHMR Hardware Prototype
 
-![LBVHMR Prototype at TechXplore Exhibition](./images/lbvhmr-techxplore-exhibition.jpg)
+Close-up of the tripod-mounted laser and ultrasonic sensing head with the microcontroller and wiring assembly.
+
+![LBVHMR Tripod-Mounted Prototype](./images/I2.png)
+
+### TechXplore Exhibition Booth (Project #23 — LBVHMR)
+
+Exhibition stall featuring the LBVHMR prototype, connected laptop interface, and Project #23 display poster.
+
+![TechXplore Project #23 Exhibition Booth](./images/I3.png)
+
+### Team & Faculty Showcase at TechXplore
+
+Showcasing the LBVHMR prototype at TechXplore with faculty member Dr. Harsh Dev and the project team.
+
+![LBVHMR Showcase with Dr. Harsh Dev and Team](./images/I1.png)
+
+![Project #23 Team at TechXplore Booth](./images/I4.jpg)
 
 ### Certificate of Participation — TechXplore (August 22, 2024)
 
@@ -34,7 +50,15 @@
 - **Recipient:** Khursheed Alam (`B.Tech CSE (Artificial Intelligence) - Third Year`, Roll No.: `1220439095`)
 - **Event:** TechXplore *"A Project Exhibition"* (August 22, 2024)
 
-![TechXplore Certificate of Participation](./images/techxplore-certificate.jpg)
+![TechXplore Certificate of Participation](./images/C2.png)
+
+### Certificate of Participation — LaserHacks 2025 (November 15–16, 2025)
+
+- **Organised By:** SCRS Student Chapter at Lasell University, USA
+- **Team:** Star Troopers (`Utkarsh Tripathi`, `Khursheed Alam`, `Raghib Imran Siddique`, `Kanhaiya Vishwakarma`, `Anish Jaiswal`)
+- **Event:** LaserHacks 2025 (November 15–16, 2025, Lasell University, USA)
+
+![LaserHacks 2025 Certificate of Participation](./images/C1.png)
 
 ## Tech Stack & Skills
 
