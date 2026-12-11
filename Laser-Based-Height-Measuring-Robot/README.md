@@ -67,6 +67,38 @@ Showcasing the LBVHMR prototype at TechXplore with faculty member Dr. Harsh Dev 
 
 ![LaserHacks 2025 Certificate of Participation](./images/C1.png)
 
+## Hardware Components & Prototyping Details
+
+### 1. Microcontroller Unit — Arduino UNO (`ATmega328P`)
+
+The **Arduino UNO** serves as the central controller for LBVHMR. It triggers the **HC-SR04** ultrasonic sensor on digital pins (`D8` Trig, `D7` Echo) to measure horizontal base distance (`base`), communicates with the **MPU6050** IMU over hardware I2C (`A4` SDA, `A5` SCL at address `0x68`) to read tilt acceleration (`AcX`, `AcY`, `AcZ`), and computes vertical height via `base * tan(angleRadians)` before streaming results over USB Serial (`9600` baud).
+
+![Arduino UNO Microcontroller Board](./images/I5.png)
+
+### 2. Laser Optical Module (Non-Contact Target Alignment)
+
+The **laser emitter and optical lens assembly** projects a focused red beam onto the target's top edge. While the operator aims the tripod-mounted head at the peak of the object, the laser spot provides precise visual alignment so the **MPU6050** records the exact elevation angle (`AngleY`) corresponding to the measured horizontal distance.
+
+![Laser Optical Emitter and Lens Assembly](./images/I6.png)
+
+### 3. Benchtop Calibration & Dual-Board Testing Setup
+
+During development, sensors, indicator LEDs, and timing logic were validated on an **acrylic breadboard test rig** with dual Arduino boards. Sensor readings were tested against physical reference targets to verify echo timing, I2C register reads (`0x3B`), and angle-to-height calculations before mounting onto the tripod assembly.
+
+![Benchtop Breadboard Testing and Sensor Calibration Rig](./images/I7.png)
+
+### 4. Core Prototyping Hardware Kit
+
+The electronics build uses an **Arduino UNO**, a **400-point solderless breadboard**, **jumper wires**, **220 Ω resistors**, **status LEDs**, and a **USB Type-B cable** for rapid circuit prototyping, firmware flashing, and real-time Serial Monitor debugging.
+
+![Arduino UNO and Breadboard Prototyping Kit](./images/I8.png)
+
+### 5. Status Indicator & Signal Verification Circuit
+
+A **3-LED indicator stage (Red, Yellow, Green)** wired through current-limiting resistors to the Arduino UNO's digital outputs and `5V`/`GND` rails was used on the breadboard to visually verify measurement states, power stability, and threshold feedback during bench testing.
+
+![Arduino UNO with Breadboard LED Status Circuit](./images/I9.png)
+
 ## Tech Stack & Skills
 
 - **Programming & Firmware:** Embedded C, Arduino IDE
