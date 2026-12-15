@@ -4,6 +4,10 @@
 **Timeline:** Apr 2025 – Oct 2025  
 **Author / Contributor:** Khursheed Alam  
 
+![T.E.R.R.A. System Overview Infographic](./A0.png)
+
+*Figure (`A0.png`): End-to-end overview of **T.E.R.R.A.** — Phase 1 Completed AI Core (4 datasets, 80+ classes, automated data pipeline, Streamlit HITL app, and unified `YOLOv8n` model) alongside Phase 2 Autonomous Rover Development (AI Camera, Raspberry Pi 5, ESP32, AprilTag navigation, precision atomizer, and Telegram alerts across Disease, Pest, Cattle, Fire, and Intruder detection classes).*
+
 ## Overview
 
 **T.E.R.R.A. (Terrestrial Environment Regulation & Response Automaton)** is an AI-powered, low-cost autonomous agricultural rover and automated vision-data pipeline designed to serve as a farmer's 24/7 "eyes and hands" in the field.
@@ -34,6 +38,60 @@ To tackle both crop loss (up to 40% lost annually to pests and diseases) and the
 | Dataset 3 | 50,000 | 30+ | 45% |
 | Dataset 4 | 40,000 | 30+ | 54% |
 
+## System Architecture & Visual Showcase (`A1` – `A8`)
+
+### 1. Closed-Loop Rover Functionalities (`A1.png`)
+
+The rover integrates four synchronized subsystems in a closed-loop field workflow:
+1. **Sense (Soil & Weather):** Bio-mimetic spiked wheels passively aerate soil while onboard sensors monitor moisture, humidity, and temperature in real time.
+2. **Navigate & Power:** Vision-based **AprilTag** markers and field signs guide autonomous battery-powered traversal.
+3. **AI Disease Detection:** Identifies plant diseases on leaves, marks the affected crop area, and notifies the farmer.
+4. **Threat Detection & Response:** Plays an audio deterrent when cattle/intruders are detected and triggers emergency IoT phone alerts upon detecting fire or smoke.
+
+![T.E.R.R.A. Rover Functionalities Diagram](./A1.png)
+
+### 2. Automatic Data Labelling — YOLO Annotation Assistant (`A2.png`)
+
+To eliminate the ~80% manual data-preparation bottleneck, the **YOLO Annotation Assistant** (built with Streamlit) supports both **Image Upload** and **Live Video** ingestion. Using a trained YOLO weights file (e.g., `dog.pt`), it automatically generates YOLO-format bounding-box labels across uploaded batches (e.g., `279` collected items in `my_dataset`) and packages them into a downloadable `.zip` archive ready for training.
+
+![YOLO Annotation Assistant Streamlit Web App](./A2.png)
+
+### 3. Real-Time Disease Detection & HITL Showcase (`A3.png`)
+
+The Streamlit detection showcase runs live inference over crop leaf imagery, displaying bounding boxes, predicted classes, and confidence scores (such as `Tomato Septoria leaf spot 0.53`, `Tomato mold leaf 0.70` / `0.66` / `0.59`, and `Tomato leaf mosaic virus 0.54`). Verified predictions are collected directly into the active dataset (`Prepare & Download Dataset`) for rapid Human-in-the-Loop (HITL) dataset curation.
+
+![Streamlit Disease Detection and Dataset Showcase](./A3.png)
+
+### 4. Autonomous Agricultural Rover Concept (`A4.png`)
+
+Concept view of the 4-wheeled **T.E.R.R.A.** field rover operating autonomously between crop rows. Its elevated, articulated camera mast provides an unobstructed overhead view for continuous crop health scouting, threat surveillance, and row-following navigation.
+
+![T.E.R.R.A. Autonomous Agricultural Rover Field Concept](./A4.png)
+
+### 5. Edge AI Compute Unit — Raspberry Pi 5 (`A5.png`)
+
+The **Raspberry Pi 5** (`Broadcom BCM2712`, dual MIPI `CAM/DISP` interfaces, PCIe, USB 3.0, Gigabit Ethernet, and 40-pin GPIO) acts as the onboard "AI brain," executing lightweight `YOLOv8n` object detection, AprilTag pose estimation, and autonomous decision logic in real time.
+
+![Raspberry Pi 5 Edge AI Compute Board](./A5.png)
+
+### 6. Embedded Control & IoT Node — ESP32 (`A6.png`)
+
+The **ESP32** Wi-Fi + Bluetooth microcontroller (`CP2102` USB-UART, 30-pin GPIO) bridges AI decisions to physical rover actions—driving motors, triggering the relay-controlled precision atomizer and audio deterrent, reading environmental sensors, and pushing critical **Telegram Bot** alerts over Wi-Fi.
+
+![ESP32 Wi-Fi and Bluetooth Microcontroller Board](./A6.png)
+
+### 7. Vision Sensor — Raspberry Pi AI Camera (`A7.png`)
+
+The **Raspberry Pi AI Camera** (`MU2416` / Sony IMX500) connects directly to the Raspberry Pi 5's CSI port to capture high-clarity crop leaf, pest, hazard, and fiducial-marker frames for on-device computer vision and AprilTag localization.
+
+![Raspberry Pi AI Camera Module](./A7.png)
+
+### 8. Low-Cost Visual Navigation — AprilTag Fiducial Markers (`A8.png`)
+
+Printed 2D **AprilTag** fiducial markers placed along crop rows form a vision-based "smart road." The rover's camera detects tag IDs and estimates 6-DoF relative position and orientation, cutting navigation hardware costs by **~45%** compared to LiDAR or RTK-GPS setups.
+
+![AprilTag Fiducial Markers for Rover Navigation](./A8.png)
+
 ## Team — Star Troopers (Babu Banarasi Das University)
 
 - **Utkarsh Tripathi** — Team Leader (Ideation & Model Training)
@@ -48,14 +106,25 @@ To tackle both crop loss (up to 40% lost annually to pests and diseases) and the
 - **Microcontrollers & Embedded IoT:** ESP32, Arduino, ESP8266 (NodeMCU), Embedded C, Closed-Loop Control, Telegram Bot API
 - **Sensors & Actuators:** Soil Moisture Sensor, DHT11/22, MQ Gas Sensor, PIR Motion Sensor, Relay Module, Targeted Atomizer / Water Pump, Audio Deterrent
 
-## Suggested Repository Structure
+## Integrated Source Code & Repositories
+
+Integrated from the team's Phase 1 repositories (originally hosted under `UtkarshTripathiCv2`) along with missing model weights (`dog.pt`), dependencies (`requirements.txt`), and XML-to-YOLO conversion utilities:
+
+- **[`pipeline/Project-D.O.G/`](./pipeline/Project-D.O.G/)** (`Project-D.O.G`) — Master dataset consolidation (`combiningalldatasetfinalworking.py`), class extraction (`extractallclassesfromyaml.py`), class balancing/sorting (`sortingclass.py`, `classimgcounting.py`), and `YOLOv8n` evaluation logs (`accu65numbers.txt`).
+- **[`pipeline/datasetshowcaseDETECTION/`](./pipeline/datasetshowcaseDETECTION/)** (`datasetshowcaseDETECTION`) — Automated dataset curation pipeline: class filtering, undersampling/oversampling (`SORTINGFROMSIZE400MIN5000MAX.py`, `TRIMMINGCLASSSIZE9000.py`), `train`/`valid`/`test` splitting (`forsplittingintraintestvalid.py`), and `master.yaml` generation (`makingdatayaml.py`).
+- **[`pipeline/XMLtoYOLOformat/`](./pipeline/XMLtoYOLOformat/)** (`XMLtoYOLOformat`) — Pascal VOC XML to YOLO TXT conversion (`convert.py`) and dataset splitting (`split_data.py`).
+- **[`webapp/`](./webapp/)** (`annotateedit`, `automaticannotationvscode`, `AUTOMATICANNOTATE`, `DOGstreamlit`, `Project-D.O.G`) — Streamlit HITL YOLO Annotation Assistants (`annotateme.py`, `workingautomaticannotatinonfinal.py`, `iamannotating.py`), D.O.G. Vision System detection & PDF report showcase (`milestone1STREAMLIT.PY`, `detected.py`), bundled YOLOv8n weights (`dog.pt`), and `requirements.txt`.
+- **Training Results Archive:** [Google Drive Results Folder](https://drive.google.com/drive/folders/1iLEItBIu8THbGV86q9entTjgaZyWAQDi?usp=sharing) (linked from `T.E.R.R.Aresultsimages`).
+
+## Repository Structure
 
 ```text
 Terrestrial-Environment-Regulation-and-Response-Automaton-TERRA/
-├── pipeline/          # Pascal VOC -> YOLO TXT scripts & master.yaml consolidation
-├── webapp/            # Streamlit Human-in-the-Loop annotation & detection showcase
-├── firmware/          # Raspberry Pi / ESP32 / Arduino Embedded C & Python control code
-├── hardware/          # Rover schematics, relay wiring diagrams, and sensor pinouts
-├── docs/              # Presentations, calibration tables, and field test logs
+├── pipeline/
+│   ├── Project-D.O.G/                # Dataset consolidation & YOLOv8 evaluation logs
+│   ├── datasetshowcaseDETECTION/     # Class filtering, balancing & train/val/test splitters
+│   └── XMLtoYOLOformat/              # Pascal VOC XML -> YOLO TXT conversion utilities
+├── webapp/                           # Streamlit HITL annotation & detection apps + dog.pt
+├── A0.png – A8.png                   # System infographics, Streamlit screenshots & hardware visuals
 └── README.md
 ```
