@@ -106,25 +106,30 @@ Printed 2D **AprilTag** fiducial markers placed along crop rows form a vision-ba
 - **Microcontrollers & Embedded IoT:** ESP32, Arduino, ESP8266 (NodeMCU), Embedded C, Closed-Loop Control, Telegram Bot API
 - **Sensors & Actuators:** Soil Moisture Sensor, DHT11/22, MQ Gas Sensor, PIR Motion Sensor, Relay Module, Targeted Atomizer / Water Pump, Audio Deterrent
 
-## Integrated Source Code & Repositories
+## Integrated Source Code & Modules
 
-Integrated from the team's Phase 1 repositories (originally hosted under `UtkarshTripathiCv2`) along with missing model weights (`dog.pt`), dependencies (`requirements.txt`), and XML-to-YOLO conversion utilities:
+Organized by working role from the team's Phase 1 repositories alongside bundled `YOLOv8n` weights (`dog.pt`), `requirements.txt`, and Pascal VOC-to-YOLO utilities:
 
-- **[`pipeline/Project-D.O.G/`](./pipeline/Project-D.O.G/)** (`Project-D.O.G`) — Master dataset consolidation (`combiningalldatasetfinalworking.py`), class extraction (`extractallclassesfromyaml.py`), class balancing/sorting (`sortingclass.py`, `classimgcounting.py`), and `YOLOv8n` evaluation logs (`accu65numbers.txt`).
-- **[`pipeline/datasetshowcaseDETECTION/`](./pipeline/datasetshowcaseDETECTION/)** (`datasetshowcaseDETECTION`) — Automated dataset curation pipeline: class filtering, undersampling/oversampling (`SORTINGFROMSIZE400MIN5000MAX.py`, `TRIMMINGCLASSSIZE9000.py`), `train`/`valid`/`test` splitting (`forsplittingintraintestvalid.py`), and `master.yaml` generation (`makingdatayaml.py`).
-- **[`pipeline/XMLtoYOLOformat/`](./pipeline/XMLtoYOLOformat/)** (`XMLtoYOLOformat`) — Pascal VOC XML to YOLO TXT conversion (`convert.py`) and dataset splitting (`split_data.py`).
-- **[`webapp/`](./webapp/)** (`annotateedit`, `automaticannotationvscode`, `AUTOMATICANNOTATE`, `DOGstreamlit`, `Project-D.O.G`) — Streamlit HITL YOLO Annotation Assistants (`annotateme.py`, `workingautomaticannotatinonfinal.py`, `iamannotating.py`), D.O.G. Vision System detection & PDF report showcase (`milestone1STREAMLIT.PY`, `detected.py`), bundled YOLOv8n weights (`dog.pt`), and `requirements.txt`.
-- **Training Results Archive:** [Google Drive Results Folder](https://drive.google.com/drive/folders/1iLEItBIu8THbGV86q9entTjgaZyWAQDi?usp=sharing) (linked from `T.E.R.R.Aresultsimages`).
+- **[`data-engineering-pipeline/pascal-voc-to-yolo-converter/`](./data-engineering-pipeline/pascal-voc-to-yolo-converter/)** *(from `XMLtoYOLOformat`)* — Pascal VOC `.xml` to YOLO `.txt` annotation converter (`convert.py`) and train/val splitter (`split_data.py`).
+- **[`data-engineering-pipeline/dataset-consolidation-and-remapping/`](./data-engineering-pipeline/dataset-consolidation-and-remapping/)** *(from `Project-D.O.G`)* — Multi-dataset merging and unified class remapping into `master.yaml` (`combiningalldatasetfinalworking.py`, `extractallclassesfromyaml.py`, `sortingclass.py`, `classimgcounting.py`, and `YOLOv8n` metrics in `accu65numbers.txt`).
+- **[`data-engineering-pipeline/dataset-filtering-and-balancing/`](./data-engineering-pipeline/dataset-filtering-and-balancing/)** *(from `datasetshowcaseDETECTION`)* — Class filtering, undersampling/oversampling (`SORTINGFROMSIZE400MIN5000MAX.py`, `TRIMMINGCLASSSIZE9000.py`), `train`/`valid`/`test` splitting (`forsplittingintraintestvalid.py`), and `data.yaml` generation (`makingdatayaml.py`).
+- **[`streamlit-apps/hitl-auto-annotation-app/`](./streamlit-apps/hitl-auto-annotation-app/)** *(from `annotateedit`, `automaticannotationvscode`, `AUTOMATICANNOTATE`)* — Streamlit Human-in-the-Loop YOLO auto-labelling assistants (`annotateme.py`, `workingautomaticannotatinonfinal.py`, `iamannotating.py`) and CLI auto-annotator (`automaticannotationpart1.py`).
+- **[`streamlit-apps/crop-detection-showcase-app/`](./streamlit-apps/crop-detection-showcase-app/)** *(from `Project-D.O.G`, `DOGstreamlit`)* — Streamlit detection showcase apps with live WebRTC, treatment recommendations, and PDF analysis reports (`milestone1STREAMLIT.PY`, `detected.py`), powered by [`streamlit-apps/models/dog.pt`](./streamlit-apps/models/dog.pt).
+- **Training Results Archive:** [Google Drive Results Folder](https://drive.google.com/drive/folders/1iLEItBIu8THbGV86q9entTjgaZyWAQDi?usp=sharing) *(from `T.E.R.R.Aresultsimages`)*.
 
 ## Repository Structure
 
 ```text
 Terrestrial-Environment-Regulation-and-Response-Automaton-TERRA/
-├── pipeline/
-│   ├── Project-D.O.G/                # Dataset consolidation & YOLOv8 evaluation logs
-│   ├── datasetshowcaseDETECTION/     # Class filtering, balancing & train/val/test splitters
-│   └── XMLtoYOLOformat/              # Pascal VOC XML -> YOLO TXT conversion utilities
-├── webapp/                           # Streamlit HITL annotation & detection apps + dog.pt
-├── A0.png – A8.png                   # System infographics, Streamlit screenshots & hardware visuals
+├── data-engineering-pipeline/
+│   ├── pascal-voc-to-yolo-converter/         # XML -> YOLO TXT conversion & splitting
+│   ├── dataset-consolidation-and-remapping/  # Multi-dataset merge & master.yaml remapping
+│   └── dataset-filtering-and-balancing/      # Class filtering, balancing & train/val/test splitters
+├── streamlit-apps/
+│   ├── hitl-auto-annotation-app/             # Streamlit & CLI HITL YOLO auto-annotation tools
+│   ├── crop-detection-showcase-app/          # Streamlit detection & PDF report showcase apps
+│   ├── models/                               # Bundled YOLOv8n weights (dog.pt)
+│   └── requirements.txt
+├── A0.png – A8.png                           # System infographics, UI & hardware visuals
 └── README.md
 ```

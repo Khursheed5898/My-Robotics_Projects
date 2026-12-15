@@ -334,7 +334,7 @@ def main():
     st.markdown('<p class="main-title">D.O.G. Vision System</p>', unsafe_allow_html=True)
     st.markdown('<p class="sub-header">AI-Powered Agricultural Monitoring</p>', unsafe_allow_html=True)
 
-    model_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dog.pt")
+    model_path = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "models", "dog.pt"))
     model = load_model(model_path)
     if not model:
         st.error("Model file 'dog.pt' not found. Please ensure it is in the same directory.")

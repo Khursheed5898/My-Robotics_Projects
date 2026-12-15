@@ -67,7 +67,7 @@ if 'processed_data' not in st.session_state:
 with st.sidebar:
     st.title("⚙️ Configuration")
     
-    DEFAULT_MODEL = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dog.pt")
+    DEFAULT_MODEL = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "models", "dog.pt"))
     model_path = st.text_input("YOLO Model Path (.pt)", DEFAULT_MODEL)
     
     # Load the model. It's cached, so this is fast after the first load.

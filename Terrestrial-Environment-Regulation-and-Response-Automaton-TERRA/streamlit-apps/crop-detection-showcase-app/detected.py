@@ -12,7 +12,7 @@ from datetime import datetime
 st.set_page_config(page_title="D.O.G Vision System", page_icon="🌿", layout="wide")
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-MODEL_PATH = os.path.join(BASE_DIR, "dog.pt")
+MODEL_PATH = os.path.abspath(os.path.join(BASE_DIR, "..", "models", "dog.pt"))
 
 # ---------------- UI STYLE ----------------
 st.markdown("""

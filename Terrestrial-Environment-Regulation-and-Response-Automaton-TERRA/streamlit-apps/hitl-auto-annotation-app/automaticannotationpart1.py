@@ -80,7 +80,8 @@ def detect_and_save(model_path, image_path, dataset_base='dataset'):
 if __name__ == '__main__':
     # --- Command-Line Argument Parsing ---
     parser = argparse.ArgumentParser(description="YOLO Fire & Smoke Detection and Training Data Generation")
-    parser.add_argument('--model', type=str, default='dog.pt', help="Path to the YOLO model file (e.g., dog.pt)")
+    default_model = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "models", "dog.pt"))
+    parser.add_argument('--model', type=str, default=default_model, help="Path to the YOLO model file (e.g., dog.pt)")
     parser.add_argument('--image', type=str, default='image1234.png', help="Path to the input image file")
 
     args = parser.parse_args()

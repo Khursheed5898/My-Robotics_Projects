@@ -16,7 +16,7 @@ st.set_page_config(
 
 # --- Path Fixing ---
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-DEFAULT_MODEL = os.path.join(BASE_DIR, "dog.pt")
+DEFAULT_MODEL = os.path.abspath(os.path.join(BASE_DIR, "..", "models", "dog.pt"))
 
 # --- Model Loading ---
 @st.cache_resource
