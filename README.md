@@ -30,7 +30,7 @@ Skilled in firmware development, microcontroller interfacing, sensor-actuator in
 | :--- | :--- | :--- | :--- |
 | **Hand Gesture-Controlled Mecanum Wheel Robot (ESP-NOW)** | Jan 2026 – Feb 2026 | ESP32, ESP-NOW, MPU6050 (I2C), Embedded C, PWM Motor Control, Mecanum Kinematics | [Hand-Gesture-Controlled-Robot](./Hand-Gesture-Controlled-Robot/README.md) |
 | **Newton’s Apple — IoT Impact & Free-Fall Drop Testing Device** | Jun 2025 – Jul 2025 | ESP32, MPU6050, TTP223 Touch Sensor, I2C, Embedded C, Wi-Fi, Telegram Bot API | [Newtons-Apple-IoT-Drop-Testing-Device](./Newtons-Apple-IoT-Drop-Testing-Device/README.md) |
-| **Smart Precision Agriculture & Autonomous Farm Safety System** | Apr 2025 – May 2025 | Arduino, ESP8266, Soil Moisture, DHT, MQ Gas, PIR, Relay Actuators, Embedded C | [Precision-Agriculture-Monitoring-System](./Precision-Agriculture-Monitoring-System/README.md) |
+| **T.E.R.R.A. — Terrestrial Environment Regulation & Response Automaton** | Apr 2025 – Oct 2025 | YOLOv8n, Python, Streamlit, Raspberry Pi 5, ESP32, Arduino, AprilTag, Soil Moisture, DHT, MQ Gas, PIR | [Terrestrial-Environment-Regulation-and-Response-Automaton-TERRA](./Terrestrial-Environment-Regulation-and-Response-Automaton-TERRA/README.md) |
 | **Laser-Based Non-Contact Vertical Height Measuring Robot** | 2023 | Embedded C, Arduino IDE, Laser Sensor Calibration, Mechatronics, 3D Prototyping | [Laser-Based-Height-Measuring-Robot](./Laser-Based-Height-Measuring-Robot/README.md) |
 
 ---
