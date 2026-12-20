@@ -54,14 +54,39 @@ For natural two-way human-robot voice interaction without analog noise:
 - **Speech-to-Text & Voice Interaction** — Real-time voice capture (`INMP441`) and spoken AI output (`MAX98357` + `4Ω` speaker).
 - **Power Management** — Buck converter voltage regulation and high-current servo rail isolation.
 
+## Firmware & Source Code Modules
+
+Organized by working subsystem (integrated from `UtkarshTripathiCv2` repositories):
+
+1. **[`servo-calibration-and-motion-control/`](./servo-calibration-and-motion-control/)** *(from `Humanoid17DOF`)*
+   - [`balanced.ino`](./servo-calibration-and-motion-control/balanced.ino) — **Humanoid Master Control v4.6**: 17-DOF (`16x PCA9685` + `HEAD_PIN 13` via `ESP32Servo`) Wi-Fi AP dashboard & balanced stand calibration.
+   - [`humanoidtodaylast.ino`](./servo-calibration-and-motion-control/humanoidtodaylast.ino) — Smooth 16-channel `PCA9685` servo web dashboard (`Reset 90°`, `Self Balance`, `Wave` sequences).
+   - [`humanoiddashboardv1.ino`](./servo-calibration-and-motion-control/humanoiddashboardv1.ino) — Initial ESP32 + PCA9685 servo slider control web UI.
+   - [`servo0to180.ino`](./servo-calibration-and-motion-control/servo0to180.ino) — Full `0°–180°` PCA9685 servo sweep calibration test.
+   - [`allservo90.py`](./servo-calibration-and-motion-control/allservo90.py) — Python (`adafruit_servokit`) script to center all 16 channels to `90°`.
+
+2. **[`voice-ai-and-motion-routines/`](./voice-ai-and-motion-routines/)** *(from `HUMANOIDROBOT`)*
+   - [`voicerpi side only.py`](./voice-ai-and-motion-routines/voicerpi%20side%20only.py) — Raspberry Pi speech-recognition controller (`"Hey Pinky"` wake word) driving GPIO `23` (Pushups LED) and GPIO `24` (Exercise LED) for optical signaling.
+   - [`WORKINGPUSHUP.ino`](./voice-ai-and-motion-routines/WORKINGPUSHUP.ino) — ESP32 `PCA9685` humanoid routine controller (`Stand`, `Hands Front`, `Hands Up`, `Pushups`, `Exercise` loops + live sliders).
+   - [`MAX98357.INO`](./voice-ai-and-motion-routines/MAX98357.INO) & [`hello.ino`](./voice-ai-and-motion-routines/hello.ino) — ESP32 `MAX98357` I2S amplifier (`BCLK=26`, `LRC=25`, `DOUT=22`) melody and flash WAV playback.
+   - [`README.md`](./voice-ai-and-motion-routines/README.md) — Raspberry Pi `voicebot.service` systemd auto-start guide.
+
+3. **[`i2s-audio-and-speech-recognition/`](./i2s-audio-and-speech-recognition/)** *(from `inmpsensor` & `maxaudio8ohm`)*
+   - [`workingledvoice.ino`](./i2s-audio-and-speech-recognition/workingledvoice.ino) — Dual-I2S ESP32 sketch (`INMP441` mic on `I2S_NUM_0` + `MAX98357` speaker on `I2S_NUM_1`) streaming PCM audio over TCP (`port 5005`) and toggling LED/voice replies.
+   - [`twinpyside.py`](./i2s-audio-and-speech-recognition/twinpyside.py) — Offline **Vosk** (`vosk-model-small-en-us-0.15`) speech-to-text TCP receiver.
+   - [`allmicspeak.ino`](./i2s-audio-and-speech-recognition/allmicspeak.ino), [`microphone.ino`](./i2s-audio-and-speech-recognition/microphone.ino), and [`max98357_sine_test.ino`](./i2s-audio-and-speech-recognition/max98357_sine_test.ino) — I2S microphone & amplifier hardware test sketches.
+
 ## Repository Structure
 
 ```text
 17-DOF-AI-Humanoid-Robot/
-├── I1.png             # Full 17-DOF AI Humanoid system architecture infographic
-├── I2.png             # 17-DOF joint ID mapping, LFD-01M servo, ESP32 & ultrasonic sensor
-├── I3.png             # Raspberry Pi 4 Model B (8GB) compute board
-├── I4.png             # MAX98357 I2S amp, 4Ω/3W speaker & INMP441 microphone
-├── 17 DOF.mp4         # Local prototype demonstration video (git-ignored > 50 MB)
+├── servo-calibration-and-motion-control/   # 17-DOF PCA9685 calibration, balance & sweep code
+├── voice-ai-and-motion-routines/           # RPi voice-to-LED optical TX, pushup/exercise routines & MAX98357 audio
+├── i2s-audio-and-speech-recognition/       # INMP441 + MAX98357 I2S TCP audio & offline Vosk STT
+├── I1.png                                  # Full 17-DOF AI Humanoid system architecture infographic
+├── I2.png                                  # 17-DOF joint ID mapping, LFD-01M servo, ESP32 & ultrasonic sensor
+├── I3.png                                  # Raspberry Pi 4 Model B (8GB) compute board
+├── I4.png                                  # MAX98357 I2S amp, 4Ω/3W speaker & INMP441 microphone
+├── 17 DOF.mp4                              # Local prototype demonstration video (git-ignored > 50 MB)
 └── README.md
 ```
