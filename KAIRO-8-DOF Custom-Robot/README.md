@@ -1,4 +1,4 @@
-# KAIRO-8 (STRIDE-8) — Custom 8-DOF Quadruped Robot
+# KAIRO-8 — Custom 8-DOF Quadruped Robot
 
 **Author:** Khursheed Alam  
 **Status:** First stable crawl achieved  
