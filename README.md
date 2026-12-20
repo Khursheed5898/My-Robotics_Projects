@@ -7,7 +7,7 @@ Lucknow, Uttar Pradesh, India | [GitHub](https://github.com/Khursheed5898) | [Li
 
 ## Summary
 
-Skilled in firmware development, microcontroller interfacing, sensor-actuator integration, and autonomous robotics. Proficient in Embedded C, C++, Python, ESP32, Arduino, AVR, and Raspberry Pi, as well as communication protocols including I2C, SPI, UART, and ESP-NOW. Built 4 hardware projects ranging from gesture-controlled robots to IoT telemetry systems.
+Skilled in firmware development, microcontroller interfacing, sensor-actuator integration, and autonomous robotics. Proficient in Embedded C, C++, Python, ESP32, Arduino, AVR, and Raspberry Pi, as well as communication protocols including I2C, SPI, UART, ESP-NOW, and custom optical signaling. Built 4 hardware projects ranging from a 17-DOF AI humanoid robot and gesture-controlled Mecanum rover to edge-AI agricultural robotics and laser sensing systems.
 
 ---
 
@@ -17,8 +17,8 @@ Skilled in firmware development, microcontroller interfacing, sensor-actuator in
 | :--- | :--- |
 | **Embedded & Programming** | Embedded C, C++, Python, MicroPython, Firmware Development, Register-Level Programming, Real-Time Control Systems, RTOS Fundamentals |
 | **Microcontrollers & SBCs** | ESP32, NodeMCU (ESP8266), Arduino (UNO, Nano, Mega), Raspberry Pi, AVR (ATmega16, ATmega328P), PIC (PIC16F877A) |
-| **Robotics, Embodied AI & CV** | Autonomous Navigation, Mecanum Kinematics, Edge AI, OpenCV, Object Detection, Sensor Fusion, Laser Sensing |
-| **Communication Protocols & IoT** | I2C, SPI, UART, USART, ESP-NOW, Wi-Fi, Bluetooth/BLE, MQTT, HTTP/REST APIs, Telegram Bot IoT Telemetry |
+| **Robotics, Embodied AI & CV** | Autonomous Navigation, Inverse Kinematics (17-DOF & Mecanum), Edge AI, OpenCV, YOLOv8, Object Detection, Sensor Fusion, Laser Sensing |
+| **Communication Protocols & IoT** | I2C, I2S (`INMP441`, `MAX98357`), SPI, UART, USART, ESP-NOW, Optical LED–LDR Signaling, Wi-Fi, Bluetooth/BLE, MQTT, HTTP/REST APIs, Telegram Bot IoT Telemetry |
 | **Sensors, Actuators & Peripherals** | MPU6050 (IMU), Ultrasonic, IR, PIR, Laser Distance, DHT11/22, MQ Gas, Soil Moisture, LDR, TTP223, DC/Servo/Stepper Motors, Relays, LCD |
 | **CAD, Simulation & EDA Tools** | Proteus, Microchip Studio, MPLAB X IDE, Arduino IDE, Tinkercad 3D CAD, Creality 3D Slicing, Rapid Prototyping, Git, VS Code |
 
@@ -28,8 +28,8 @@ Skilled in firmware development, microcontroller interfacing, sensor-actuator in
 
 | Project | Timeline | Core Tech Stack | Folder |
 | :--- | :--- | :--- | :--- |
+| **17-DOF AI Humanoid Robot** | 2026 | Raspberry Pi 4 (8GB), ESP32, 17x LFD-01M Servos, Optical LED–LDR Link, INMP441, MAX98357 I2S, Inverse Kinematics | [17-DOF-AI-Humanoid-Robot](./17-DOF-AI-Humanoid-Robot/README.md) |
 | **Hand Gesture-Controlled Mecanum Wheel Robot (ESP-NOW)** | Jan 2026 – Feb 2026 | ESP32, ESP-NOW, MPU6050 (I2C), Embedded C, PWM Motor Control, Mecanum Kinematics | [Hand-Gesture-Controlled-Robot](./Hand-Gesture-Controlled-Robot/README.md) |
-| **Newton’s Apple — IoT Impact & Free-Fall Drop Testing Device** | Jun 2025 – Jul 2025 | ESP32, MPU6050, TTP223 Touch Sensor, I2C, Embedded C, Wi-Fi, Telegram Bot API | [Newtons-Apple-IoT-Drop-Testing-Device](./Newtons-Apple-IoT-Drop-Testing-Device/README.md) |
 | **T.E.R.R.A. — Terrestrial Environment Regulation & Response Automaton** | Apr 2025 – Oct 2025 | YOLOv8n, Python, Streamlit, Raspberry Pi 5, ESP32, Arduino, AprilTag, Soil Moisture, DHT, MQ Gas, PIR | [Terrestrial-Environment-Regulation-and-Response-Automaton-TERRA](./Terrestrial-Environment-Regulation-and-Response-Automaton-TERRA/README.md) |
 | **Laser-Based Non-Contact Vertical Height Measuring Robot** | 2023 | Embedded C, Arduino IDE, Laser Sensor Calibration, Mechatronics, 3D Prototyping | [Laser-Based-Height-Measuring-Robot](./Laser-Based-Height-Measuring-Robot/README.md) |
 
