@@ -4,7 +4,7 @@
 
 ## Overview
 
-Dedicated workspace for custom 3D CAD mechanical designs, printable STL parts, slicing profiles, and rapid-prototyped enclosures used across the robotics portfolio (including custom quadruped leg linkages for **KAIRO-8**, Mecanum chassis frames for the **Hand Gesture-Controlled Robot**, sensor mounts for **LBVHMR**, and rover components for **T.E.R.R.A.**).
+Dedicated workspace for custom 3D CAD mechanical designs, printable STL parts, slicing profiles, and rapid-prototyped enclosures used across the robotics portfolio (including custom quadruped leg linkages for **KAIRO**, Mecanum chassis frames for the **Hand Gesture-Controlled Robot**, sensor mounts for **LBVHMR**, and rover components for **T.E.R.R.A.**).
 
 ## Tools & Workflow
 
