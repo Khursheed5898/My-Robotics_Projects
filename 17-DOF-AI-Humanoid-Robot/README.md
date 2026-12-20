@@ -1,6 +1,6 @@
-# 17-DOF AI Humanoid Robot — Robotics Meets Embedded AI
+# 17-DOF AI Humanoid Robot — Embedded AI & Robotics
 
-**Timeline:** 2026  
+**Timeline:** Jan 2026 – Mar 2026  
 **Status:** Active Prototype (Basic movement & servo calibration achieved)  
 **Author:** Khursheed Alam  
 
@@ -54,6 +54,13 @@ For natural two-way human-robot voice interaction without analog noise:
 - **Embedded Systems & Hardware Integration** — Interfacing I2S audio peripherals, ultrasonic sensing, and distributed Pi + ESP32 compute.
 - **Speech-to-Text & Voice Interaction** — Real-time voice capture (`INMP441`) and spoken AI output (`MAX98357` + `4Ω` speaker).
 - **Power Management** — Buck converter voltage regulation and high-current servo rail isolation.
+
+## Tech Stack
+
+- **Compute & Microcontrollers:** Raspberry Pi 4 (8GB), ESP32
+- **Programming:** Python, Embedded C/C++
+- **Actuation & Audio/Optical Hardware:** 17 Servo Motors (`LFD-01M`), `INMP441` I2S Microphone, `MAX98357` I2S Amplifier (`4Ω / 3W` Speaker), LED, LDR, Ultrasonic Sensor, Battery & Buck Converters
+- **Robotics & Communication:** Optical Communication (`LED → LDR`), Inverse Kinematics, Servo Calibration, Speech-to-Text & Voice Interaction
 
 ## Firmware & Source Code Modules
 

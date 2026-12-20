@@ -1,6 +1,6 @@
 # LBVHMR — Laser-Based Non-Contact Vertical Height Measuring Robot
 
-**Timeline:** 2023 *(Team Project | Exhibited at TechXplore, Aug 22, 2024)*  
+**Timeline:** 2023 *(Team Project)*  
 **Event:** TechXplore — *"A Project Exhibition"* (School of Engineering, Babu Banarasi Das University, Lucknow)  
 **Exhibition Date:** August 22, 2024  
 **Author:** Khursheed Alam  
