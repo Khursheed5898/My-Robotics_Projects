@@ -1,7 +1,7 @@
 # Khursheed Alam — Embedded Systems, Robotics & IoT Portfolio
 
 **Embedded Systems, Robotics & IoT Engineer** (B.Tech CSE – Artificial Intelligence, 2026)  
-Lucknow, Uttar Pradesh, India | [GitHub](https://github.com/Khursheed5898) | [LinkedIn](https://linkedin.com/in/khursheed-alam-51a76121b) | [Portfolio](https://khursheed4k.vercel.app)
+Lucknow, Uttar Pradesh, India – 226028 | [khursheed5898@gmail.com](mailto:khursheed5898@gmail.com) | [GitHub](https://github.com/Khursheed5898/My-Robotics_Projects) | [LinkedIn](https://linkedin.com/in/khursheed-alam-51a76121b) | [Portfolio](https://khursheed4k.vercel.app)
 
 ---
 
@@ -28,12 +28,12 @@ Skilled in firmware development, microcontroller interfacing, sensor-actuator in
 
 | Project | Timeline | Core Tech Stack | Folder |
 | :--- | :--- | :--- | :--- |
+| **KAIRO — Custom 8-DOF Quadruped Robot** | Sep 2026 – Oct 2026 | ESP32, 8x Servo Motors, Embedded C/C++, 3D CAD Design, 3D Printing, Motion Control, Hardware Integration | [KAIRO-8-DOF Custom-Robot](./KAIRO-8-DOF%20Custom-Robot/README.md) |
 | **17-DOF AI Humanoid Robot** | 2026 | Raspberry Pi 4 (8GB), ESP32, 17x LFD-01M Servos, Optical LED–LDR Link, INMP441, MAX98357 I2S, Inverse Kinematics | [17-DOF-AI-Humanoid-Robot](./17-DOF-AI-Humanoid-Robot/README.md) |
-| **KAIRO — Custom 8-DOF Quadruped Robot** | 2026 | ESP32, 8x Servo Motors, Custom 3D CAD & Printing, Ultrasonic Sensor, Li-ion Power, Embedded C/C++ | [KAIRO-8-DOF Custom-Robot](./KAIRO-8-DOF%20Custom-Robot/README.md) |
-| **Hand Gesture-Controlled Mecanum Wheel Robot (ESP-NOW)** | Jan 2026 – Feb 2026 | ESP32, ESP-NOW, MPU6050 (I2C), Dual L298N, 3D-Printed Chassis, Tank & Mecanum Kinematics | [Hand-Gesture-Controlled-Robot](./Hand-Gesture-Controlled-Robot/README.md) |
-| **T.E.R.R.A. — Terrestrial Environment Regulation & Response Automaton** | Apr 2025 – Oct 2025 | YOLOv8n, Python, Streamlit, Raspberry Pi 5, ESP32, Arduino, AprilTag, Soil Moisture, DHT, MQ Gas, PIR | [Terrestrial-Environment-Regulation-and-Response-Automaton-TERRA](./Terrestrial-Environment-Regulation-and-Response-Automaton-TERRA/README.md) |
+| **Hand Gesture-Controlled Mecanum Wheel Robot (ESP-NOW)** | Jan 2026 – Feb 2026 | ESP32, ESP-NOW, MPU6050 (I2C), Embedded C, PWM Motor Control, Mecanum Kinematics | [Hand-Gesture-Controlled-Robot](./Hand-Gesture-Controlled-Robot/README.md) |
+| **T.E.R.R.A. (Smart Precision Agriculture & Autonomous Farm Safety)** | Apr 2025 – May 2025 *(Node)* / Oct 2025 *(AI Core)* | Arduino, ESP8266, Soil Moisture, DHT, MQ Gas, PIR, Relay Actuators, Embedded C, YOLOv8n, Raspberry Pi 5, ESP32 | [Terrestrial-Environment-Regulation-and-Response-Automaton-TERRA](./Terrestrial-Environment-Regulation-and-Response-Automaton-TERRA/README.md) |
 | **Laser-Based Non-Contact Vertical Height Measuring Robot** | 2023 | Embedded C, Arduino IDE, Laser Sensor Calibration, Mechatronics, 3D Prototyping | [Laser-Based-Height-Measuring-Robot](./Laser-Based-Height-Measuring-Robot/README.md) |
-| **3D Manufacturing & Rapid Robotics Prototyping** | Ongoing | Tinkercad / Parametric CAD, Creality 3D Slicing, PLA/PETG Custom Chassis & Linkages | [3D-Manufacturing](./3D-Manufacturing/README.md) |
+| **3D Manufacturing & Rapid Robotics Prototyping** | 2023 – 2026 | Tinkercad 3D CAD, Creality 3D Slicing, Rapid Prototyping, Custom Chassis & Linkages | [3D-Manufacturing](./3D-Manufacturing/README.md) |
 
 ---
 

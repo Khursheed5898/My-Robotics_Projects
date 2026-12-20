@@ -1,5 +1,6 @@
 # 17-DOF AI Humanoid Robot — Robotics Meets Embedded AI
 
+**Timeline:** 2026  
 **Status:** Active Prototype (Basic movement & servo calibration achieved)  
 **Author:** Khursheed Alam  
 

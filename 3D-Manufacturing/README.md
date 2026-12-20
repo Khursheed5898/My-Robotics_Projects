@@ -1,5 +1,6 @@
 # 3D Manufacturing & Rapid Robotics Prototyping
 
+**Timeline:** 2023 – 2026 *(Ongoing)*  
 **Author:** Khursheed Alam  
 
 ## Overview

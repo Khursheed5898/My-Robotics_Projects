@@ -1,7 +1,7 @@
 # T.E.R.R.A. — Terrestrial Environment Regulation & Response Automaton
 
 **Team:** Star Troopers (Babu Banarasi Das University, Lucknow)  
-**Timeline:** Apr 2025 – Oct 2025  
+**Timeline:** Apr 2025 – May 2025 *(Smart Precision Agriculture & Autonomous Farm Safety Node)* | Extended through Oct 2025 *(T.E.R.R.A. AI Core)*  
 **Author / Contributor:** Khursheed Alam  
 
 ![T.E.R.R.A. System Overview Infographic](./A0.png)
@@ -26,7 +26,7 @@ To tackle both crop loss (up to 40% lost annually to pests and diseases) and the
   - **Disease / Pest Detection:** Targeted atomizer delivers precise micro-dose spraying instead of broad chemical application.
   - **Cattle / Wildlife Intrusion:** Audio deterrent (e.g., dog bark) scares animals away from crops.
   - **Fire / Intruder Hazard:** Instant critical alert sent to the farmer's phone via **Telegram Bot API**.
-  - **Environmental & Farm Safety Sensing:** Integrates **Soil Moisture**, **DHT11/22** temperature/humidity, **MQ Gas**, and **PIR** motion sensors with relay-driven water pump and alarm actuators.
+  - **Environmental & Farm Safety Sensing:** Multi-sensor **Arduino / ESP8266** control node integrating **Soil Moisture**, **DHT11/22** temperature/humidity, **MQ Gas**, and **PIR** motion sensors with closed-loop threshold automation for relay-driven water pump precision irrigation and real-time intrusion/gas-hazard alarm actuators.
 - **Bio-Mimetic Spiked Wheels:** Passively aerates soil as the rover traverses the field to improve soil health.
 
 ## Unified Dataset Summary (`YOLOv8n`)

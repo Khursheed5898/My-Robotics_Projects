@@ -1,5 +1,6 @@
 # KAIRO — Custom 8-DOF Quadruped Robot
 
+**Timeline:** Sep 2026 – Oct 2026  
 **Author:** Khursheed Alam  
 **Status:** First stable crawl achieved  
 
@@ -14,7 +15,7 @@
 ## Key Features
 
 - **100% Custom 3D-Printed Mechanics:** Designed from a blank CAD workspace and fabricated with raw filament for lightweight quadruped leg geometry.
-- **8-DOF Quadruped Locomotion:** 4 legs × 2 servo-actuated joints per leg (`8 servos` total) executing coordinated crawling gaits in **Embedded C/C++**.
+- **8-DOF Quadruped Locomotion & Motion Control:** 4 legs × 2 servo-actuated joints per leg (`8 servos` total) programmed and calibrated for coordinated leg movements and initial stable crawling in **Embedded C/C++** through iterative mechanical prototyping.
 - **ESP32 Control & Sensing:** Powered by an **ESP32** main controller paired with a front-mounted **ultrasonic distance sensor**.
 - **Onboard Li-ion Power:** Dual side-mounted 18650 Li-ion battery packs for untethered crawling operation.
 
@@ -23,8 +24,8 @@
 - **Microcontroller:** ESP32
 - **Programming:** Embedded C / C++
 - **Actuation & Sensing:** 8x Servo Motors (2 DOF per leg), Ultrasonic Distance Sensor
-- **CAD & Manufacturing:** Custom 3D CAD Modeling, 3D Printing (FDM Filament Prototyping)
-- **Robotics:** Quadruped Gait Generation & Locomotion Control
+- **CAD & Manufacturing:** 3D CAD Design, 3D Printing (FDM Filament Prototyping), Hardware Integration
+- **Robotics:** Motion Control, Quadruped Gait Generation & Locomotion Control
 
 ## Repository Structure
 
