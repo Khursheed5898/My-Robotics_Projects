@@ -1,6 +1,6 @@
 # Hand Gesture-Controlled Mecanum Wheel Robot (ESP-NOW)
 
-**Timeline:** Jan 2026 – Feb 2026  
+**Timeline:** Aug 2026  
 **Author:** Khursheed Alam  
 
 ![Hand Gesture Controlled Car System Infographic](./Hand-Gesture%20Controlled%20Robot%20Car%20Infographic-3.png)
