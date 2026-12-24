@@ -108,7 +108,8 @@ A **3-LED indicator stage (Red, Yellow, Green)** wired through current-limiting 
 
 ## Firmware / Source Code
 
-- [code/lbvhmr_height_measurement.ino](./code/lbvhmr_height_measurement.ino) — Arduino sketch combining the **HC-SR04** ultrasonic sensor (base distance `base`) and **MPU6050** IMU (elevation angle `AngleY` via I2C `0x68`) to compute vertical height using `height = base * tan(angleRadians)`.
+- [code/lbvhmr_height_measurement.ino](./code/lbvhmr_height_measurement.ino) — Arduino sketch combining the **HC-SR04** ultrasonic sensor (base distance `base`) and **MPU6050** IMU (elevation angle `AngleY` via I2C `0x68`) with out-of-range and angle guards.
+- [code/lbvhmr_calibrated_laser.ino](./code/lbvhmr_calibrated_laser.ino) *(from `oldLBVHMR`)* — Original Arduino sketch featuring the empirical `height + ((2.0 / 15) * height)` calibration offset.
 
 ## Suggested Repository Structure
 

@@ -115,6 +115,7 @@ Organized by working role from the team's Phase 1 repositories alongside bundled
 - **[`data-engineering-pipeline/dataset-filtering-and-balancing/`](./data-engineering-pipeline/dataset-filtering-and-balancing/)** *(from `datasetshowcaseDETECTION`)* — Class filtering, undersampling/oversampling (`SORTINGFROMSIZE400MIN5000MAX.py`, `TRIMMINGCLASSSIZE9000.py`), `train`/`valid`/`test` splitting (`forsplittingintraintestvalid.py`), and `data.yaml` generation (`makingdatayaml.py`).
 - **[`streamlit-apps/hitl-auto-annotation-app/`](./streamlit-apps/hitl-auto-annotation-app/)** *(from `annotateedit`, `automaticannotationvscode`, `AUTOMATICANNOTATE`)* — Streamlit Human-in-the-Loop YOLO auto-labelling assistants (`annotateme.py`, `workingautomaticannotatinonfinal.py`, `iamannotating.py`) and CLI auto-annotator (`automaticannotationpart1.py`).
 - **[`streamlit-apps/crop-detection-showcase-app/`](./streamlit-apps/crop-detection-showcase-app/)** *(from `Project-D.O.G`, `DOGstreamlit`)* — Streamlit detection showcase apps with live WebRTC, treatment recommendations, and PDF analysis reports (`milestone1STREAMLIT.PY`, `detected.py`), powered by [`streamlit-apps/models/dog.pt`](./streamlit-apps/models/dog.pt).
+- **[`embedded-sensor-and-alert-node/`](./embedded-sensor-and-alert-node/)** *(from `soilmoisturesensor`, `telgrambotalert.ino`)* — ESP32 agricultural & safety node sketches for **MQ-2 Gas** (`gas.ino`), calibrated **Soil Moisture %** (`soilmoisture.ino`, `updatedmoisture.ino`), and **Telegram Bot** Wi-Fi hazard alerts (`telegram.ino`).
 - **Training Results Archive:** [Google Drive Results Folder](https://drive.google.com/drive/folders/1iLEItBIu8THbGV86q9entTjgaZyWAQDi?usp=sharing) *(from `T.E.R.R.Aresultsimages`)*.
 
 ## Repository Structure
@@ -130,6 +131,7 @@ Terrestrial-Environment-Regulation-and-Response-Automaton-TERRA/
 │   ├── crop-detection-showcase-app/          # Streamlit detection & PDF report showcase apps
 │   ├── models/                               # Bundled YOLOv8n weights (dog.pt)
 │   └── requirements.txt
+├── embedded-sensor-and-alert-node/           # ESP32 MQ-2 gas, soil moisture & Telegram Bot alert sketches
 ├── A0.png – A8.png                           # System infographics, UI & hardware visuals
 └── README.md
 ```
