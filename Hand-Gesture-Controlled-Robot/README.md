@@ -3,7 +3,7 @@
 **Timeline:** Aug 2026  
 **Author:** Khursheed Alam  
 
-![Hand Gesture Controlled Car System Infographic](./Hand-Gesture%20Controlled%20Robot%20Car%20Infographic-3.png)
+![Hand Gesture Controlled Car System Infographic](./I1.png)
 
 ## Overview
 
@@ -35,21 +35,21 @@ Integrated from `UtkarshTripathiCv2` (`GESTURE` & `handgesturecarespnow`):
 
 ## Hardware Prototype & Architecture
 
-### Physical Prototype Build (`I1.png`)
+### System Overview (`I1.png`)
+
+System architecture and dual-mode wireless gesture control overview.
+
+![Hand Gesture-Controlled Mecanum Robot Overview](./I1.png)
+
+### Physical Prototype Build (`I2.png`)
 
 Top view of the custom 3D-printed chassis showing the **ESP32** controller wired via ribbon jumpers to **dual L298N motor driver boards** driving the four **Mecanum wheels**.
 
-![Hand Gesture-Controlled Mecanum Robot Prototype](./I1.png)
+![Hand Gesture-Controlled Mecanum Robot Prototype](./I2.png)
 
-### Hardware Component Layout (`Screenshot 2026-12-10 161842.png`)
+### Development Milestone Update (`I3.png`)
 
-Component breakdown of the 4WD Mecanum platform including the **ESP32**, expansion board, **ultrasonic sensor**, **passive buzzer**, **LED/IR modules**, **micro servo**, **4x gear motors**, **Mecanum wheels**, and **battery case**.
-
-![4WD Mecanum Hardware Component Diagram](./Screenshot%202026-12-10%20161842.png)
-
-### Development Milestone Update (`Screenshot 2026-12-20 154535.png`)
-
-![Tank and Mecanum Drive Progress Post](./Screenshot%202026-12-20%20154535.png)
+![Tank and Mecanum Drive Progress Post](./I3.png)
 
 ## Tech Stack & Skills
 
@@ -65,9 +65,8 @@ Component breakdown of the 4WD Mecanum platform including the **ESP32**, expansi
 Hand-Gesture-Controlled-Robot/
 ├── tank-mode-esp-now/                                    # ESP-NOW proportional tank TX/RX + MAC utility
 ├── mecanum-mode-esp-now/                                 # FreeRTOS omnidirectional Mecanum TX/RX firmware
-├── Hand-Gesture Controlled Robot Car Infographic-3.png   # System overview & drive modes
-├── I1.png                                                # Physical prototype (3D chassis + dual L298N + ESP32)
-├── Screenshot 2026-12-10 161842.png                      # 4WD Mecanum hardware component layout
-├── Screenshot 2026-12-20 154535.png                      # Drive mode milestone update
+├── I1.png                                                # System overview & drive modes
+├── I2.png                                                # Physical prototype (3D chassis + dual L298N + ESP32)
+├── I3.png                                                # Drive mode milestone update
 └── README.md
 ```
